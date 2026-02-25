@@ -1,0 +1,11 @@
+[Unit]
+Description=MemOpt Adaptive Memory Optimization Daemon
+After=multi-user.target
+
+[Service]
+ExecStart=/usr/local/bin/memopt
+Restart=always
+User=root
+
+[Install]
+WantedBy=multi-user.target
