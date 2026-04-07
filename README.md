@@ -1,10 +1,19 @@
 # Memopt++
 
+
+
 **Memopt++** is a C++-based adaptive Linux memory governor that proactively reduces memory pressure using **cgroups v2**, **ZRAM compression**, and **KSM deduplication** to prevent system lag and OOM crashes under heavy workloads.
 
 Instead of reacting *after* an OOM event, Memopt++ acts early.
 
 ---
+without memopt++
+<img width="1600" height="920" alt="image" src="https://github.com/user-attachments/assets/dcb6aabf-0a67-4ada-8a2d-948040058e2c" />
+with memopt++
+<img width="1600" height="958" alt="image" src="https://github.com/user-attachments/assets/e11ccdba-3849-43bc-8cfd-3d13615dbfc9" />
+
+
+
 
 ##  Overview
 
